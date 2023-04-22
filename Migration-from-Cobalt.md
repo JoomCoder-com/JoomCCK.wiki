@@ -1,0 +1,1 @@
+Follow this steps to migrate from Cobalt CCK v8 to JoomCCK v4+
