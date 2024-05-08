@@ -1,3 +1,5 @@
+# Migration from Cobalt 8 (by MintJoomla)
+
 Follow this steps to migrate from Cobalt CCK v8 to JoomCCK v4+
 
 1. Make a backup or your Joomla 3 website using Akeeba Backup.
