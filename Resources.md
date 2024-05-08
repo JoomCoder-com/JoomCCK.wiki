@@ -1,1 +1,4 @@
-Welcome to the JoomCCK wiki!
+# Support
+## Free Support
+## Premium Support
+# More resources
